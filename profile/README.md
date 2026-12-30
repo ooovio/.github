@@ -20,11 +20,15 @@ Build a reputation through craftsmanship and trade in a shared world without com
 
 A robot takes on the headlines, one block at a time.
 
+[YouTube](https://www.youtube.com/@NoowsTV) · [X](https://x.com/NoowsTV) · [TikTok](https://www.tiktok.com/@noowstv) · [Discord](https://discord.gg/noows)
+
 <a href="https://ooovio.com/#vidqa"><img src="https://raw.githubusercontent.com/ooovio/.github/main/profile/assets/vidqa-banner.webp" alt="VidQA" width="680"></a>
 
 ### [VidQA](https://ooovio.com/#vidqa)
 
 Short animated films that explain everyday puzzles.
+
+[YouTube](https://www.youtube.com/channel/UCLw5RuThOGKAEI62FysNJfw) · [X](https://x.com/vidqastudio) · [TikTok](https://www.tiktok.com/@vidqastudio)
 
 ---
 
