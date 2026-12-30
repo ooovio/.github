@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://ooovio.com/"><img src="https://raw.githubusercontent.com/ooovio/.github/main/profile/assets/ooovio-logo.webp" alt="ooovio — blue pixels, lilac glass and gold" width="720"></a>
+  <a href="https://ooovio.com/"><img src="https://raw.githubusercontent.com/ooovio/.github/main/profile/assets/ooovio-logo-transparent.png" alt="ooovio — blue pixels, lilac glass and gold" width="720"></a>
 
   <h1>Building Looots</h1>
   <p>Craft. Trade. Build your reputation.</p>
